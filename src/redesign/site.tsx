@@ -2465,8 +2465,8 @@ export function ContactPage() {
   return (
     <SiteLayout active="contact">
       <SEO
-        title="Contact Ryzolve — We Reply Within One Business Hour"
-        description="Questions about Ryzolve, pricing, or an active demo? Call (936) 355-0920, email pas@ryzolve.com, or send the form — we answer within one business hour, Mon–Fri."
+        title="Contact Ryzolve — Call, Email, or Send a Message"
+        description="Questions about Ryzolve, pricing, or an active demo? Call (936) 355-0920, email pas@ryzolve.com, or send the form — we reply within 24–48 business hours."
         path="/contact"
         keywords={[
           'contact Ryzolve',
@@ -2494,7 +2494,7 @@ export function ContactPage() {
                 </span>
               ))}
             </p>
-            <span className="rz-pill rz-contact-hero-pill">We typically reply within 1 business hour</span>
+            <span className="rz-pill rz-contact-hero-pill">We typically reply within 24–48 business hours</span>
             <h1>
               <span className="rz-tr-hline"><span style={{ animationDelay: '.12s' }}>{contact.title}</span></span>
             </h1>
@@ -2520,12 +2520,12 @@ export function ContactPage() {
                 <div className="rz-form-success">
                   <div className="rz-success-mark">✓</div>
                   <h3>Thank you for contacting us</h3>
-                  <p>We received your note and will reply to <strong style={{ color: 'var(--rz-ink)' }}>{form.email}</strong> within one business hour.</p>
+                  <p>We received your note and will reply to <strong style={{ color: 'var(--rz-ink)' }}>{form.email}</strong> within 24–48 business hours.</p>
                 </div>
               ) : (
                 <>
                   <h2 style={{ fontSize: 24, fontWeight: 600, letterSpacing: '-0.4px', margin: 0, color: 'var(--rz-ink)' }}>{contact.formTitle}</h2>
-                  <p style={{ fontSize: 14, color: 'var(--rz-ink-2)', margin: '6px 0 18px' }}>We answer within one business hour, Mon–Fri.</p>
+                  <p style={{ fontSize: 14, color: 'var(--rz-ink-2)', margin: '6px 0 18px' }}>We reply within 24–48 business hours.</p>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14 }}>
                     <label className="rz-field">
                       <span className="rz-field-label">First Name <span className="rz-req">*</span></span>
